@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الغزال للملابس | الصفحة الرئيسية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #b45309; 
+            --light: #f8fafc;
+            --text: #0f172a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            /* تطبيق خط الرقعة على الموقع بالكامل */
+            font-family: 'Aref Ruqaa', serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .search-container {
+            flex: 1;
+            min-width: 200px;
+            text-align: right;
+        }
+
+        .search-container input {
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid #cbd5e1;
+            width: 80%;
+            max-width: 300px;
+            outline: none;
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 1.1rem;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            justify-content: flex-end;
+        }
+
+        .logo-text {
+            font-size: 2.2rem; /* تكبير الخط لأنه رقعة فخمة */
+            font-weight: bold;
+            color: white;
+            letter-spacing: 1px;
+        }
+
+        .geometric-ghazal {
+            width: 40px;
+            height: 40px;
+            position: relative;
+            background: var(--accent);
+            clip-path: polygon(50% 0%, 100% 35%, 82% 100%, 18% 100%, 0% 35%); 
+        }
+        .geometric-ghazal::before {
+            content: '';
+            position: absolute;
+            top: 5px; left: 5px; right: 5px; bottom: 5px;
+            background: var(--primary);
+            clip-path: polygon(50% 0%, 100% 35%, 82% 100%, 18% 100%, 0% 35%);
+        }
+
+        nav {
+            width: 100%;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.4rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(30, 41, 59, 0.8), rgba(30, 41, 59, 0.8)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.4rem; }
+
+        .categories {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-decoration: none;
+            color: var(--text);
+            border: 1px solid #e2e8f0;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .category-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .category-title {
+            padding: 15px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            background: white;
+            border-top: 3px solid var(--accent);
+        }
+
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="search-container">
+            <input type="text" placeholder="ابحث عن ملابسك المفضلة...">
+        </div>
+
+        <div class="logo-area">
+            <span class="logo-text">الغزال</span>
+            <div class="geometric-ghazal"></div>
+        </div>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="classic.html">قسم الكلاسيك</a>
+            <a href="casual.html">قسم الكاجوال</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>أزياء الغزال العالمية</h2>
+        <p>أرقى الملابس الرجالي والشبابي بأعلى خامات وأقل أسعار</p>
+    </div>
+
+    <div class="categories">
+        <h3 style="font-size: 2rem; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 5px; margin-bottom: 20px;">أقسام المصنع</h3>
+        
+        <div class="categories-grid">
+            <a href="classic.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500" alt="كلاسيك" class="category-img">
+                <div class="category-title">القمصان والبدل الكلاسيك 👔</div>
+            </a>
+
+            <a href="casual.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500" alt="كاجوال" class="category-img">
+                <div class="category-title">التيشرتات والملابس الكاجوال 👕</div>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © مصنع الغزال لعام 2026</p>
+    </footer>
+
+</body>
+</html>

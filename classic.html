@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الغزال | قسم الكلاسيك والدفع</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #1e293b; --accent: #b45309; --light: #f8fafc; --text: #0f172a; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Aref Ruqaa', serif; }
+        body { background-color: var(--light); color: var(--text); }
+
+        header { background-color: var(--primary); color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; border-bottom: 4px solid var(--accent); }
+        .search-container { flex: 1; min-width: 200px; text-align: right; }
+        .search-container input { padding: 8px 15px; border-radius: 20px; border: 1px solid #cbd5e1; width: 80%; max-width: 300px; font-family: 'Aref Ruqaa', serif; font-size: 1.1rem; }
+        .logo-area { display: flex; align-items: center; gap: 12px; }
+        .logo-text { font-size: 2.2rem; font-weight: bold; color: white; }
+        .geometric-ghazal { width: 40px; height: 40px; background: var(--accent); clip-path: polygon(50% 0%, 100% 35%, 82% 100%, 18% 100%, 0% 35%); }
+        nav { width: 100%; margin-top: 15px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 1.4rem; }
+
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        h2 { text-align: center; margin-bottom: 30px; color: var(--primary); font-size: 2.5rem; }
+
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .product-card { background: white; border-radius: 15px; border: 1px solid #e2e8f0; overflow: hidden; text-align: center; padding-bottom: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); }
+        .product-img { width: 100%; height: 280px; object-fit: cover; }
+        .product-title { font-size: 1.5rem; margin: 15px 0 5px; font-weight: bold; }
+        .product-price { color: var(--accent); font-size: 1.6rem; font-weight: bold; margin-bottom: 15px; }
+
+        .btn { background: var(--primary); color: white; border: none; padding: 8px 25px; border-radius: 5px; cursor: pointer; font-weight: bold; text-decoration: none; font-size: 1.3rem; display: inline-block; }
+        .btn:hover { background: var(--accent); }
+
+        .payment-section { background: white; border: 2px solid var(--accent); border-radius: 15px; padding: 30px; margin-top: 50px; text-align: center; }
+        .payment-section h3 { font-size: 1.8rem; }
+        .payment-section p { font-size: 1.3rem; }
+        .pay-number { background: #f0fdf4; color: #16a34a; font-size: 2rem; font-weight: bold; padding: 5px 20px; border-radius: 10px; display: inline-block; margin: 15px 0; border: 1px dashed #16a34a; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="search-container"><input type="text" placeholder="ابحث عن ملابسك المفضلة..."></div>
+        <div class="logo-area"><span class="logo-text">الغزال</span><div class="geometric-ghazal"></div></div>
+        <nav><a href="index.html">الرئيسية</a><a href="classic.html">قسم الكلاسيك</a><a href="casual.html">قسم الكاجوال</a></nav>
+    </header>
+
+    <div class="container">
+        <h2>قمصان وبدل كلاسيك فاخرة 👔</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1620012253295-c05518e993be?w=500" alt="قميص أبيض" class="product-img">
+                <div class="product-title">قميص كلاسيك أبيض تركي</div>
+                <div class="product-price">450 ج.م</div>
+                <a href="#checkout" class="btn">شراء الآن</a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598808503742-dd34bd0433d0?w=500" alt="قميص أسود" class="product-img">
+                <div class="product-title">قميص أسود ملكي قطن 100%</div>
+                <div class="product-price">480 ج.م</div>
+                <a href="#checkout" class="btn">شراء الآن</a>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0?w=500" alt="بدلة" class="product-img">
+                <div class="product-title">بدلة كاملة مظهر إيطالي رفيع</div>
+                <div class="product-price">2500 ج.م</div>
+                <a href="#checkout" class="btn">شراء الآن</a>
+            </div>
+        </div>
+
+        <div class="payment-section" id="checkout">
+            <h3>💳 طريقة الدفع السريع وشحن الأوردر</h3>
+            <p style="margin-top: 10px; color: #64748b;">لطلب أي قطعة، يرجى تحويل المبلغ على رقم المحفظة الإلكترونية للمصنع:</p>
+            <div class="pay-number">01099823741</div>
+            <p style="font-weight: bold; color: var(--primary); font-size: 1.4rem;">بعد التحويل، تواصل مع الدعم لـتأكيد المقاس والعنوان فورا!</p>
+        </div>
+    </div>
+
+    <footer style="background: var(--primary); color: #94a3b8; text-align: center; padding: 20px; margin-top: 40px; font-size: 1.2rem;">
+        <p>جميع الحقوق محفوظة © مصنع الغزال لعام 2026</p>
+    </footer>
+
+</body>
+</html>
